@@ -33,10 +33,9 @@ export default function Home() {
         <div>
           <motion.p initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} className="inline-block rounded-full bg-ink px-4 py-1 text-[15px] font-bold text-ground">{site.status}</motion.p>
           <motion.h1 initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.1, duration: 0.6 }} className="mt-6 font-display text-[2.6rem] leading-[1.05] md:text-[4.2rem]">
-            I build full-stack apps from database to interface.
+            I build fullstack apps from database to interface.
           </motion.h1>
-          <p className="mt-6 max-w-[46ch] text-xl">I'm {site.name}, based in {site.location}. I make AI, automation and secure web platforms that handle real workflows like M-Pesa spending, rentals and campus life.</p>
-          <p className="mt-3 max-w-[46ch] text-[17px] font-medium">B.Sc. Computer Science at Zetech University (2028). IT support intern, Jan to Apr 2026.</p>
+          <p className="mt-6 max-w-[46ch] text-xl">I'm {site.name}, based in {site.location}. I build modern software solutions that combine thoughtful engineering, clean interfaces, and practical functionality.</p>
           <div className="mt-9 flex flex-wrap gap-4">
             <ButtonLink href="#work" tone="pink">See my work</ButtonLink>
             <ButtonLink href={site.cv} tone="paper">Download CV</ButtonLink>
@@ -59,8 +58,8 @@ export default function Home() {
 
       <section id="work" className="scroll-mt-24 border-y-2 border-ink bg-paper py-14">
         <div className={wrap}>
-          <h2 className="font-display text-4xl md:text-5xl">Selected work</h2>
-          <p className="mt-2 max-w-[56ch] text-xl">{projects.length} projects, each printed as a cloth on the line. Drag sideways and open any piece for the case study.</p>
+          <h2 className="font-display text-4xl md:text-5xl">Featured work</h2>
+          <p className="mt-2 max-w-[56ch] text-xl"> Drag sideways and open any piece for the case study.</p>
         </div>
         <Clothesline items={projects} />
       </section>
