@@ -198,7 +198,7 @@ Software Developer | Computer Science Student
 I build modern software and web solutions that combine thoughtful engineering, clean interfaces, and practical functionality.
 
 - GitHub: [K1nkyio](https://github.com/K1nkyio)
-- Portfolio: [portfolio-nick-tan.vercel.app](https://portfolio-nick-tan.vercel.app)
+- Portfolio: [portfolio-nick-tan.vercel.app](https://nicholasmaina.vercel.app/)
 
 ---
 
